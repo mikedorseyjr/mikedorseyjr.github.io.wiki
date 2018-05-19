@@ -1,5 +1,5 @@
 
-This is my first notebook. I'm going to make it print "Hello world!"
+This is my first notebook. I'm going to make it print "Hello world!" You can actually find the notebook over at [the site repo](https://github.com/mikedorseyjr/mikedorseyjr.github.io/blob/master/stuff/An%20amusing%20first%20notebook.ipynb).
 
 
 
